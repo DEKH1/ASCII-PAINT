@@ -5,3 +5,4 @@ A console-based ASCII art editor with a built-in online gallery for sharing your
 - Canvas size: 180×50
 
 Current version: 1.0
+You can support the project by leaving stars in the Telegram channel: @dekhi_exe
